@@ -8,8 +8,6 @@ Conjunto de experimentos que voy a compartir públicamente de artefactos de soft
 ### 1. [Experimento SDD](https://github.com/jvagliat/sdd_kmp_voice_visualizer_ring)
 La excepción absoluta de la escritura manual ya publicada hace meses.
 
-Url: https://github.com/jvagliat/sdd_kmp_voice_visualizer_ring
-
 ### 2. [Experimento A2A + [any] framework + CopilotKit](./a2a-copilotkit/)
 Lab aprovecho para probar las últimas versiones de multiples frameworks de orquestación de agentes coordinandolos con A2A. UI para interactuar con ellos utilizando AGUI y CopilotKit:
 - Frameworks: LangChain, Agno, Microsoft Agent Framework, Pydantic AI, + ... 
@@ -18,4 +16,3 @@ Lab aprovecho para probar las últimas versiones de multiples frameworks de orqu
 - CopilotKit: UI para interactuar con agentes desarrollada con React.
 
 Estado: en progreso. 
-Path: ./a2a-copilotkit/
