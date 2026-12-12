@@ -16,3 +16,10 @@ Lab aprovecho para probar las últimas versiones de multiples frameworks de orqu
 - CopilotKit: UI para interactuar con agentes desarrollada con React.
 
 Estado: en progreso. 
+
+## Ideas de Posibles Tópicos Siguientes
+### A2A: incluir los principales frameworks actuales y novedades de CopilotKit que no vi
+### Lab de voz con LiveKits y comparativa de ElevenLabs con algunos modelos nuevos
+### AI Code Review con Qodo
+### Algo de evals: promptfoo, ragas y/o deepeval
+### Red Teaming de agentes
